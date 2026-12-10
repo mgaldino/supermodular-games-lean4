@@ -1,4 +1,7 @@
 import Bargaining.Basic
 import Bargaining.Rubinstein.Basic
-import Bargaining.BaronFerejohn.Basic
+import Bargaining.BaronFerejohn.Equilibrium
+import Bargaining.BaronFerejohn.Checks
+import Bargaining.BaronFerejohn.Proposition3Checks
+import Bargaining.BaronFerejohn.SingletonCounterexample
 import Bargaining.Screening.Basic

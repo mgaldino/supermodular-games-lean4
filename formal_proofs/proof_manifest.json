@@ -1,0 +1,268 @@
+{
+  "id": "baron_ferejohn_proposition_3",
+  "checked_on": "2026-12-09",
+  "paper_file": "https://bugarinmauricio.com/wp-content/uploads/2021/09/1989-baron-ferejohn.pdf",
+  "paper_doi": "10.2307/1961664",
+  "paper_pdf_sha256": "b7a99c38a238d330ddd5c206fe09a4e3958cf7c1d6b776cf389fb5e2cd99d912",
+  "paper_statement_hash": "9254cefe03aee4a50c97f5afe41e562f173d21b6da9cefb7af3f57e77db7ae79",
+  "paper_definitions_hash": "f3e5d6b49102f335ac35adf810cf65461606e27cd4eb497980a73bd95f49f0a6",
+  "paper_extraction": {
+    "command": "pdftotext -f FIRST -l LAST -layout article.pdf OUTPUT",
+    "version": "26.01.0",
+    "pdf_page_ranges_in_hash_order": [
+      [
+        12,
+        14
+      ],
+      [
+        23,
+        23
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        26,
+        26
+      ]
+    ],
+    "extract_sha256": {
+      "printed-1191-1193.txt": "49c702377cc16bcddc5fd40250ab08818ace10e9280b2f3fdf796460d4ab9f0b",
+      "printed-1202.txt": "38be9aed997f5488bf7bfcb57d6cb46c9afea1db9ff8b8cc7255efe7f4364720",
+      "printed-1183-1187.txt": "4c0f9ea0b5860ccd925561e781dcbee96a76acc28cd9bf7a5bd09476e4cd1e8a",
+      "printed-1205.txt": "45f4fd7bedd42665b3f8bd7ed812322bb14b517274f67a7f859f1010cdef1f27"
+    }
+  },
+  "scope": "Proposição 3 de Baron–Ferejohn para n ímpar com n ≥ 3 e desconto comum em [0,1]. Duas direções para estratégias puras, refinamento de votação e correspondência com o jogo do artigo.",
+  "status": "END_TO_END_VERIFIED",
+  "status_reason": "A revisão independente aprovou as duas direções, o refinamento de votação e a correspondência com o jogo do artigo para n ímpar com n ≥ 3 e δ em [0,1].",
+  "lean_theorems": [
+    "Bargaining.BaronFerejohn.paper_proposition3",
+    "Bargaining.BaronFerejohn.PureProfile.paper_proposition3",
+    "Bargaining.BaronFerejohn.PrivateOfferProfile.finite_lottery_characterization",
+    "Bargaining.BaronFerejohn.stationary_necessity",
+    "Bargaining.BaronFerejohn.Profile.PaperForm.immediate_agreement_and_values",
+    "Bargaining.BaronFerejohn.Profile.refinedVoteTree_iff_cutoffVoteTree",
+    "Bargaining.BaronFerejohn.Profile.voteValue_eq_legal_roundValue",
+    "Bargaining.BaronFerejohn.Profile.SameLegalActions.isLegalSubgamePerfect",
+    "Bargaining.BaronFerejohn.Profile.isPublic_iff_exists_toFull",
+    "Bargaining.BaronFerejohn.PureProfile.isSubgamePerfect_iff",
+    "Bargaining.BaronFerejohn.Game.average_eq_recognition_conditional",
+    "Bargaining.BaronFerejohn.Game.invitationProbability_uniform",
+    "Bargaining.BaronFerejohn.Game.deterministicStationary_isStationaryRefined",
+    "Bargaining.BaronFerejohn.Game.privateStationary_paperForm",
+    "Bargaining.BaronFerejohn.Game.pathLaw_map_public",
+    "Bargaining.BaronFerejohn.PureProfile.pathPayoff_projection",
+    "Bargaining.BaronFerejohn.PureProfile.value_eq_integral_publicPayoff",
+    "Bargaining.BaronFerejohn.PrivateOfferProfile.pathPayoff_projection",
+    "Bargaining.BaronFerejohn.PrivateOfferProfile.value_eq_integral_pathPayoff",
+    "Bargaining.BaronFerejohn.Profile.pathPayoff_of_approvesAfter",
+    "Bargaining.BaronFerejohn.Profile.pathPayoff_of_no_approval",
+    "Bargaining.BaronFerejohn.PureProfile.paper_proposition3_of_valueStationarity",
+    "Bargaining.BaronFerejohn.stationary_necessity_on_live",
+    "Bargaining.BaronFerejohn.PureProfile.IsSubgamePerfect.mixed_unilateral"
+  ],
+  "lean_files": {
+    "Bargaining/BaronFerejohn/Basic.lean": "400048efdb63694fc3216ddcc41efe098942d89480ec1a4ffb3216526d9cc092",
+    "Bargaining/BaronFerejohn/Checks.lean": "e722aa726a0a3ac8007acf1152445da668d513fa384b14408309d5777deced1f",
+    "Bargaining/BaronFerejohn/ConverseBase.lean": "ed2451a7b1b12314635b96b159369efccac4d4f323c4fd00718b534d21a87075",
+    "Bargaining/BaronFerejohn/Equilibrium.lean": "711acb2400ea72446f993dfb5947243ed53bc6fc974fd6ef38637b7a4a12b828",
+    "Bargaining/BaronFerejohn/LegalPrefix.lean": "020f5c32ffcf146be80a6590d8f7bb73792bdf3faade849bacea6b02c4ed5c07",
+    "Bargaining/BaronFerejohn/LegalProfile.lean": "3afbbc88ce38b1d1f95cb92b426eba1e9c6f196a2c493cf8afed98ac162b7090",
+    "Bargaining/BaronFerejohn/Necessity.lean": "c3347f3b0ea520e19d69c47d6fe9fd11056bc019c79a121b7eb13f684e2a52cc",
+    "Bargaining/BaronFerejohn/PaperGame.lean": "a6868ace9f3e42c77948f60dd02a827b25fba63e84e121677ae2d263b3aa31d1",
+    "Bargaining/BaronFerejohn/PaperPath.lean": "094d2a5172f431fe870d5681b88ace407466bd561d61c1c35d5d9828a04de41b",
+    "Bargaining/BaronFerejohn/PathPayoff.lean": "66ae4c0c7642e038f484c804620d88cb77947363d3921104150e7192a3b71e0e",
+    "Bargaining/BaronFerejohn/Prop3Support.lean": "3911105d362aceb8e93552d0b3c61f7b411a5db87457e75aa5a3df66c100a589",
+    "Bargaining/BaronFerejohn/Proposition3.lean": "b94c0df96715a17cf0066ef064777613ef50f147a79a208c3541a5b150d449a7",
+    "Bargaining/BaronFerejohn/Proposition3Checks.lean": "9d429ed432902e9aefde2b6a829b86694107af251dc2101d21dd0403225677a8",
+    "Bargaining/BaronFerejohn/Proposition3Specification.lean": "78e97aed43c75c3fb9429d8dc6c974d54ed893f1c6465517e0415ada20b7a42e",
+    "Bargaining/BaronFerejohn/PublicMixtures.lean": "9941b57967106a52f0654e1d926fa67581e4bd59bdcc443bd6aac74dfa152510",
+    "Bargaining/BaronFerejohn/Refinement.lean": "95056b8dbfb16273938e2efbb01dd26c7ae82a81b1c79cc88432cfcf167d4d48",
+    "Bargaining/BaronFerejohn/SingletonCounterexample.lean": "3e87956f5280c5e9154d128ae4e63fce35ed6f966fc3b75e38cc5cf8446b1e87",
+    "Bargaining/BaronFerejohn/Specification.lean": "5d4b200f33a4cb092bb957490d3fe9d9d3bcb8581b52fff42ba7b5633881f2d2",
+    "Bargaining.lean": "3a6ef5a9c7bf49e89c8f713bd41dde010117e90913d413b411ebac07527b7d6a"
+  },
+  "lean_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "build": {
+    "command": "lake build",
+    "status": "PASSING",
+    "jobs": 8281,
+    "sorry_count": 0,
+    "base_git_head": "7e382fb366c9d272cf9bde828cb167cb389ab80f",
+    "toolchain": "leanprover/lean4:v4.29.0",
+    "dependency_revisions": {
+      "mathlib": "8a178386ffc0f5fef0b77738bb5449d50efeea95",
+      "plausible": "83e90935a17ca19ebe4b7893c7f7066e266f50d3",
+      "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "importGraph": "48d5698bc464786347c1b0d859b18f938420f060",
+      "proofwidgets": "3c52dee17f0cd89c1ec14de78920d1bdaa3d26b3",
+      "aesop": "7152850e7b216a0d409701617721b6e469d34bf6",
+      "Qq": "707efb56d0696634e9e965523a1bbe9ac6ce141d",
+      "batteries": "756e3321fd3b02a85ffda19fef789916223e578c",
+      "Cli": "7802da01beb530bf051ab657443f9cd9bc3e1a29"
+    },
+    "configuration_sha256": {
+      "lean-toolchain": "651c8accb402b0c071cd336e9d3dc0a55516b1bfb434ddc4801f14936785b1d2",
+      "lakefile.toml": "bc220d258fe9361bc22283861ccc820689b604ed55202945141b61f812f61199",
+      "lake-manifest.json": "48a643bdcb511cc40d7171e6034ad42b2070926935310ac71601ba3a2e8ebd69"
+    },
+    "log_sha256": "95bf4b4fa4736009887f64ebc3e079eb233a6bd46fbd9869ea99a00b5f9d7056",
+    "source_bundle_sha256": "0bc56bde124ce1d6efba7d7575fb8babc27a21342512406703ede5ba2c078506"
+  },
+  "numeric_audit_script": "scripts/check_baron_ferejohn.R",
+  "numeric_audit_sha256": "f9570e2f90931af3595efbdaf316659ebc23f6e3b44556ded3f85f350ffa844a",
+  "numeric_audit": {
+    "command": "env LC_ALL=C Rscript --vanilla scripts/check_baron_ferejohn.R",
+    "status": "PASS",
+    "size_discount_cases": 30,
+    "proposal_ballot_comparisons": 53000,
+    "public_prefix_voting_comparisons": 255900,
+    "log_sha256": "450d6df5df16f7e4d66aa3b9f22b7d3a2aede8204807f38860353bba41da2689"
+  },
+  "report_sha256": {
+    "quality_reports/lean_fidelity_baron_ferejohn.md": "cd8bb45fd1172fcfcef025edbfdce05802bf5c1cfdacea41e8b874f52f489d71",
+    "quality_reports/lean_adversarial_baron_ferejohn.md": "d74b5ee52d3f1fc104738ad74649436af1dd1469151ae8da5a072af941c0416e",
+    "quality_reports/lean_fidelity_baron_ferejohn_prop3.md": "ef9124f2e1dd6828de8daecd5077a59385ca36e01120c373c27bc58674540f11",
+    "quality_reports/lean_adversarial_baron_ferejohn_prop3_v1.md": "7976c9647aa71bc9406c37cf1fd1cae73f6b09e6f398274d95326b57f6ac747d",
+    "quality_reports/lean_adversarial_baron_ferejohn_prop3.md": "725c3522e99cefca8cf8e65c7e0f935d47f267ecc93d274f95408995a6780204",
+    "quality_reports/lean_adversarial_baron_ferejohn_prop3_escopo.md": "f8d1593b4ad621a3dc5c9bf5e4c86bc2a0682e3ab666bd81b2c56c37b2c8e8fd"
+  },
+  "paper_proposition_coverage": {
+    "sufficiency_and_converse_with_stationary_actions": "END_TO_END_VERIFIED",
+    "sufficiency_and_converse_under_value_stationarity": "END_TO_END_VERIFIED",
+    "voting_refinement": "END_TO_END_VERIFIED",
+    "public_game_and_infinite_path_correspondence": "END_TO_END_VERIFIED",
+    "canonical_uniform_lottery_realization": "END_TO_END_VERIFIED",
+    "deterministic_balance_note_16": "END_TO_END_VERIFIED",
+    "public_integrable_mixed_deviations": "END_TO_END_VERIFIED",
+    "general_behavioral_equilibrium_characterization": "OUTSIDE_DELIMITED_THEOREMS"
+  },
+  "certified_result": {
+    "id": "baron_ferejohn_closed_rule_symmetric_existence",
+    "scope": "Existência do perfil estacionário simétrico e resultados do perfil da Proposição 3. Regra fechada, maioria estrita, n ≥ 3 e desconto comum em [0,1].",
+    "status": "END_TO_END_VERIFIED",
+    "status_reason": "Equilíbrio e payoffs derivados das primitivas do jogo, com assinatura e fidelidade revisadas no escopo de existência.",
+    "unverified_assumptions": [],
+    "adversarial_review": "quality_reports/lean_adversarial_baron_ferejohn.md",
+    "adversarial_status": "PASS_SEM_RESSALVAS"
+  },
+  "numeric_audit_prop3": {
+    "command": "env LC_ALL=C Rscript --vanilla scripts/check_baron_ferejohn_prop3.R",
+    "script_sha256": "5ba89084a059fd4d45fb90f292eddb50179bc1c92f705db9e4f73d8c2b72eb8d",
+    "log_sha256": "7779b62a6e3c953e1ec14030632d1c47a3ab90ffc3b98c3a5905ca0f365f8e58",
+    "status": "PASS",
+    "value_discount_cases": 34465,
+    "recognition_coalition_draws": 5167,
+    "legislatures_in_scope": [
+      3,
+      5,
+      7
+    ],
+    "value_discount_cases_in_scope": 34450,
+    "recognition_coalition_draws_in_scope": 5166
+  },
+  "adversarial_review": {
+    "status": "PASS_SEM_RESSALVAS",
+    "report": "quality_reports/lean_adversarial_baron_ferejohn_prop3_escopo.md",
+    "source_bundle_sha256": "0bc56bde124ce1d6efba7d7575fb8babc27a21342512406703ede5ba2c078506",
+    "previous_review": {
+      "status": "FAIL_COM_RESSALVAS",
+      "report": "quality_reports/lean_adversarial_baron_ferejohn_prop3.md",
+      "previous_review": {
+        "status": "FAIL_COM_RESSALVAS",
+        "report": "quality_reports/lean_adversarial_baron_ferejohn_prop3_v1.md",
+        "source_bundle_sha256": "d3be2ae5fefbe3f2229dc58a440fb7a40028c4b5c4073bde683eac725222cd40"
+      },
+      "delimited_status": "PASS_SEM_RESSALVAS",
+      "report_sha256": "725c3522e99cefca8cf8e65c7e0f935d47f267ecc93d274f95408995a6780204",
+      "source_bundle_sha256": "92f0c75698da372bd84910bf7ff637a41f5596ad4673385557e87b84e0126624"
+    },
+    "report_sha256": "f8d1593b4ad621a3dc5c9bf5e4c86bc2a0682e3ab666bd81b2c56c37b2c8e8fd"
+  },
+  "existence_signature_mutation": {
+    "change": "{_extra : True}",
+    "standalone_compilation": "PASS",
+    "default_build_with_mutation": "FAILS_AT_SIGNATURE_CHECK",
+    "default_build_after_restoration": "PASS",
+    "logs_sha256": {
+      "final-baseline.log": "7a7e998014be2cdcedd9ad01854117ed86a6e343c40eb70fbf686bb23c615d78",
+      "final-standalone-mutant.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final-mutant.log": "1ea2075cd7439d7e0c2c384a06a3638a046ac80c2f50be8e220d311f6366f157",
+      "final-restored.log": "85534d8d0abe2efbe611085900aa456950460f37f4ff175c2c37097bd8092339"
+    }
+  },
+  "signature_mutation": {
+    "change": "{_extra : True}",
+    "theorem": "Bargaining.BaronFerejohn.paper_proposition3",
+    "baseline": "PASS",
+    "standalone_compilation": "PASS",
+    "default_build_with_mutation": "FAILS_AT_SIGNATURE_CHECK",
+    "default_build_after_restoration": "PASS",
+    "diagnostic": "Bargaining/BaronFerejohn/Proposition3Checks.lean:11:2",
+    "logs_sha256": {
+      "mutation-baseline.log": "36018863341651d61bda55dea694389af394dc096a33a70585d89706f738f3d0",
+      "mutation-rejected.log": "73f0ce0fce7f223795a20b1d14f9b73ba85a4200c36052cc4c0a3ec0ef7cd805",
+      "mutation-restored.log": "c9b2298971b5efe091b70c962848ca71c64098843378d7afc7178df85aefc4e7",
+      "mutation-standalone.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "axiom_check": {
+    "theorem_count": 27,
+    "log_sha256": "a54a1ca315e3783e9441ccc397872e195807aca6528cf8abdae1f40a1a7009d5",
+    "sorry_ax_found": false,
+    "custom_axiom_found": false
+  },
+  "formulations": {
+    "action_stationarity_pure": "n ímpar com n ≥ 3 e δ em [0,1].",
+    "value_stationarity_pure": "n ímpar com n ≥ 3 e δ em [0,1]. Os valores referem-se ao início da sessão, depois do reconhecimento e durante a votação.",
+    "lottery": "Realização formal da loteria uniforme. O teorema auxiliar de estratégias privadas usa uma semente finita e igualdade de ações com a semente fixada."
+  },
+  "correspondence_signature_mutation": {
+    "change": "{_extra : True}",
+    "theorem": "Bargaining.BaronFerejohn.Game.pathLaw_map_public",
+    "baseline": "PASS",
+    "standalone_compilation": "PASS",
+    "default_build_with_mutation": "FAILS_AT_SIGNATURE_CHECK",
+    "default_build_after_restoration": "PASS",
+    "diagnostic": "Bargaining/BaronFerejohn/Proposition3Checks.lean:24:2",
+    "logs_sha256": {
+      "mutation-baseline.log": "36018863341651d61bda55dea694389af394dc096a33a70585d89706f738f3d0",
+      "mutation-rejected.log": "70d6ab998e1519cbd6ed73b35b389ac90e8afe4de3b82e6569bc45bcca20805d",
+      "mutation-restored.log": "0020a7b1f4405aff788eb73fe311cef9709cb1ce9837c3d6818701c2b214d033",
+      "mutation-standalone.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "public_mixtures_signature_mutation": {
+    "change": "{_extra : True}",
+    "theorem": "Bargaining.BaronFerejohn.PureProfile.IsSubgamePerfect.mixed_unilateral",
+    "baseline": "PASS",
+    "standalone_compilation": "PASS",
+    "default_build_with_mutation": "FAILS_AT_SIGNATURE_CHECK",
+    "default_build_after_restoration": "PASS",
+    "diagnostic": "Bargaining/BaronFerejohn/Proposition3Checks.lean:34:2",
+    "logs_sha256": {
+      "mutation-baseline.log": "36018863341651d61bda55dea694389af394dc096a33a70585d89706f738f3d0",
+      "mutation-rejected.log": "9de014bceaa0d6249bef27a1a9e1c89cc9104dd5d676c629a0830bd8d74dbd42",
+      "mutation-restored.log": "5cc9704e2d48fb098071ab36b0e46482e2c2bad9da13c4e39cb626bf840ed6aa",
+      "mutation-standalone.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "observations": {
+    "singleton_extension": {
+      "description": "Na extensão para n = 1 e δ = 1, valores estacionários admitem rejeitar a primeira oferta.",
+      "lean_file": "Bargaining/BaronFerejohn/SingletonCounterexample.lean",
+      "lean_theorems": [
+        "Bargaining.BaronFerejohn.singleton_valueStationarity_counterexample",
+        "Bargaining.BaronFerejohn.not_paper_proposition3_under_unqualified_valueStationarity"
+      ],
+      "additional_axiom_check": "Bargaining.BaronFerejohn.singleton_stationary_necessity_on_live"
+    }
+  },
+  "signature_log_sha256": "bc18d4bc4afe1e00b9c40e35c256d983808ccd5b66f6c5ddd00f7838ef3989ca"
+}
